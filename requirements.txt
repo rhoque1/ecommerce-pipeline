@@ -1,0 +1,11 @@
+faker 
+pandas
+google-cloud-bigquery
+google-cloud-bigquery-storage
+psycopg2-binary
+python-dotenv
+pyarrow
+db-dtypes
+sqlalchemy
+matplotlib
+seaborn

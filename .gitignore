@@ -1,0 +1,6 @@
+venv/
+.env
+__pychache__/
+*.pyc
+data/
+credentials.json
